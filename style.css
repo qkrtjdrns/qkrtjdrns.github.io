@@ -1,0 +1,12 @@
+
+body{margin:0;background:#fff}[hidden]{display:none!important}a.jl{color:#2b61a8;text-decoration:none}a.jl:hover{color:#c93a2b;text-decoration:underline;text-underline-offset:3px}button[data-p]:hover,button[data-h]:hover{color:#c93a2b}
+a{color:#15202a}a:hover{color:#c93a2b}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+canvas,img{display:block}
+:focus-visible{outline:3px solid #2b61a8;outline-offset:3px}
+.area{position:relative}
+.area button.tab:hover{color:#c93a2b!important}
+a.pl{color:#15202a;text-decoration:underline;text-decoration-color:#b4bec5;text-underline-offset:3px}a.pl:hover{color:#c93a2b;text-decoration-color:#c93a2b}
+.open::after{content:"";position:absolute;inset:0}
+.area:hover .open span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:#c93a2b}
+.tab:hover{color:#c93a2b}
