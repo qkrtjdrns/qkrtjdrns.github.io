@@ -4,9 +4,8 @@ a{color:#15202a}a:hover{color:#c93a2b}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}
 canvas,img{display:block}
 :focus-visible{outline:3px solid #2b61a8;outline-offset:3px}
-.area{position:relative}
-.area button.tab:hover{color:#c93a2b!important}
-a.pl{color:#15202a;text-decoration:underline;text-decoration-color:#b4bec5;text-underline-offset:3px}a.pl:hover{color:#c93a2b;text-decoration-color:#c93a2b}
+.area{position:relative;container-type:inline-size}.ts{display:none}@container (max-width:639px){.tl{display:none}.ts{display:inline}}
+@media (max-width:700px){nav[aria-label="Research areas"]{display:grid!important;grid-template-columns:1fr 1fr!important;gap:0 18px!important}nav[aria-label="Research areas"] button{font-size:15px!important;min-height:46px!important;text-align:left;width:100%}}
 .open::after{content:"";position:absolute;inset:0}
 .area:hover .open span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:#c93a2b}
 .tab:hover{color:#c93a2b}
